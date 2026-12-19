@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --apple-blue: #0071e3;
+    --apple-link: #0066cc;
+    --apple-ink: #1d1d1f;
+    --apple-secondary: #6e6e73;
+    --apple-tertiary: #86868b;
+    --apple-gray: #f5f5f7;
+  }
+
+  html {
+    font-family:
+      -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue',
+      'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-white text-[#1d1d1f];
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: rgba(0, 113, 227, 0.18);
+    color: #1d1d1f;
+  }
+
+  button,
+  summary {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.18);
+    border-radius: 999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.32);
+  }
+}
+
+@layer components {
+  /* Apple 风格毛玻璃导航 */
+  .apple-glass {
+    background: rgba(255, 255, 255, 0.78);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+
+  .apple-pill {
+    @apply inline-flex items-center justify-center rounded-full bg-[#0071e3] px-5 py-3 text-[17px] font-medium leading-none text-white transition duration-200 hover:bg-[#0077ed] active:scale-[0.98];
+  }
+
+  .apple-pill-sm {
+    @apply inline-flex items-center justify-center rounded-full bg-[#0071e3] px-4 py-[7px] text-[12px] font-medium leading-none text-white transition duration-200 hover:bg-[#0077ed] active:scale-[0.98];
+  }
+
+  .apple-link {
+    @apply text-[#0066cc] transition hover:underline;
+  }
+
+  .apple-mono {
+    font-family: 'SF Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .apple-focus {
+    @apply focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#0071e3]/35;
+  }
+
+  .hairline {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.08);
+  }
+}
+
+/* 详情页文献片段箭头 */
+details.apple-details[open] .apple-chevron {
+  transform: rotate(180deg);
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
