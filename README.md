@@ -113,9 +113,9 @@ biostrain-ai/
 │  ├─ App.tsx                   # hash 路由（总览 / 菌株阵容 / AI 搜索 / 菌株页 / 404）、全局导航与页脚
 │  ├─ index.css                 # 浅色主题基础样式、毛玻璃、胶囊按钮与字体栈
 │  ├─ pages/
-│  │  ├─ HomePage.tsx           # 首页总览：双栏 Hero、少女主视觉、AI 搜索框、整体统计、内容说明
+│  │  ├─ HomePage.tsx           # 首页总览：双栏 Hero、少女主视觉、搜索框、整体统计、内容说明
 │  │  ├─ LineupPage.tsx         # 菌株阵容页：20 张菌株卡片按钮
-│  │  ├─ AiSearchPage.tsx       # AI 选型搜索页：搜索、三阶段进度、流式回答、候选与证据
+│  │  ├─ AiSearchPage.tsx       # 智能选型搜索页：搜索、三阶段进度、流式回答、候选与证据
 │  │  └─ StrainPage.tsx         # 菌株独立档案页（局部导航 + 五大数据区块）
 │  ├─ components/
 │  │  ├─ AnimeMascot.tsx        # 原创 Q 版科研少女 SVG 吉祥物
