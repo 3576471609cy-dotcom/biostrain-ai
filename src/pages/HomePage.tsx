@@ -113,16 +113,16 @@ export default function HomePage({ onOpenLineup, onOpenAI }: HomePageProps) {
               <input
                 value={ask}
                 onChange={(e) => setAsk(e.target.value)}
-                placeholder="描述你的需求，让 AI 帮你挑菌株…"
+                placeholder="描述你的需求，比如想找什么菌株…"
                 aria-label="描述选型需求"
                 className="min-w-0 flex-1 bg-transparent px-1 py-2 text-[14px] text-[#1d1d1f] outline-none placeholder:text-[#86868b] md:text-[15px]"
               />
               <button
                 type="submit"
-                aria-label="让 AI 开始检索"
+                aria-label="开始选型检索"
                 className="apple-focus flex h-9 shrink-0 items-center gap-1.5 rounded-full bg-[#0071e3] px-4 text-[13px] font-medium text-white transition hover:bg-[#0077ed] active:scale-[0.98]"
               >
-                AI 检索
+                智能选型
                 <ArrowUp className="h-3.5 w-3.5" />
               </button>
             </motion.form>
@@ -233,7 +233,7 @@ export default function HomePage({ onOpenLineup, onOpenAI }: HomePageProps) {
                 <Sparkles className="h-4 w-4" />
               </span>
               <span>
-                <span className="block text-[13px] font-semibold leading-tight">AI 选型</span>
+                <span className="block text-[13px] font-semibold leading-tight">智能选型</span>
                 <span className="block text-[11px] leading-tight text-white/60">一句话找菌</span>
               </span>
             </motion.div>
@@ -425,7 +425,7 @@ export default function HomePage({ onOpenLineup, onOpenAI }: HomePageProps) {
             {STRAINS.length} 株菌，总有一株适合你的课题。
           </h2>
           <p className="mx-auto mt-4 max-w-[480px] text-[16px] leading-relaxed text-[#6e6e73] md:text-[17px]">
-            可以进菌株阵容慢慢挑，也可以直接把需求告诉 AI，让它按条件推荐。
+            可以进菌株阵容慢慢挑，也可以直接输入需求，按条件筛一筛。
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
             <button type="button" onClick={onOpenLineup} className="apple-pill apple-focus">
@@ -437,7 +437,7 @@ export default function HomePage({ onOpenLineup, onOpenAI }: HomePageProps) {
               className="apple-link apple-focus inline-flex items-center gap-1 rounded-sm text-[16px]"
             >
               <Sparkles className="h-4 w-4" />
-              试试 AI 选型
+              试试智能选型
             </button>
           </div>
         </motion.div>

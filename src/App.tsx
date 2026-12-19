@@ -145,7 +145,7 @@ export default function App() {
                 className="apple-focus inline-flex items-center gap-1 rounded-full border border-black/[0.08] bg-white/70 px-3 py-[6px] text-[12px] font-medium text-[#1d1d1f] transition hover:bg-white"
               >
                 <Sparkles className="h-3.5 w-3.5 text-[#0071e3]" />
-                AI 检索
+                智能选型
               </button>
             )}
             {route.page === 'home' && (

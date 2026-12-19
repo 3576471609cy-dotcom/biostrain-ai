@@ -147,7 +147,7 @@ export default function AiSearchPage({ initialQuery, onOpenStrain, onBack, onOpe
             <ChevronLeft className="h-4 w-4" />
             返回总览
           </button>
-          <span className="text-[13px] font-semibold text-[#1d1d1f]">AI 选型搜索</span>
+          <span className="text-[13px] font-semibold text-[#1d1d1f]">智能选型检索</span>
           <span className="apple-mono text-[11px] text-[#86868b]">{STRAINS.length} 株菌</span>
         </div>
       </div>
@@ -162,7 +162,7 @@ export default function AiSearchPage({ initialQuery, onOpenStrain, onBack, onOpe
         >
           <p className="inline-flex items-center gap-1.5 rounded-full bg-[#0071e3]/[0.08] px-3.5 py-1.5 text-[12px] font-medium text-[#0071e3]">
             <Sparkles className="h-3.5 w-3.5" />
-            内置 {STRAINS.length} 株菌 · 本地知识库驱动
+            内置 {STRAINS.length} 株菌 · 本地规则匹配 · 离线可用
           </p>
           <h1 className="mx-auto mt-4 max-w-[760px] text-[34px] font-semibold leading-[1.1] tracking-[-0.03em] text-[#1d1d1f] sm:text-[48px] md:text-[60px]">
             把需求说清楚，
@@ -274,7 +274,8 @@ export default function AiSearchPage({ initialQuery, onOpenStrain, onBack, onOpe
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#0071e3] text-white">
                   <Sparkles className="h-3.5 w-3.5" />
                 </span>
-                <span className="text-[15px] font-semibold text-[#1d1d1f]">AI 解读</span>
+                <span className="text-[15px] font-semibold text-[#1d1d1f]">选型解读</span>
+                <span className="rounded-full bg-black/[0.05] px-2 py-0.5 text-[11px] text-[#86868b]">本地规则生成</span>
                 {phase === 'streaming' && <span className="text-[12px] text-[#86868b]">正在整理推荐与依据…</span>}
               </div>
               {error ? (
